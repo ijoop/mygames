@@ -1,2 +1,2 @@
-# mygames
-for games
+# deepshaftminer
+its a game
